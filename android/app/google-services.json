@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "879944051689",
+    "project_id": "complementer-knight",
+    "storage_bucket": "complementer-knight.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879944051689:android:b4fc45b3f65f0b28567978",
+        "android_client_info": {
+          "package_name": "liarisknight.complementer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDULTSnqwBcFgseYu4DHlK7uEuKNZx3tGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
